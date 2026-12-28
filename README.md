@@ -2,7 +2,12 @@
 
 A 4-page interactive Power BI report on sales, delivery, customer experience and sellers for Olist, a Brazilian e-commerce marketplace.
 
-![Dashboard](dashboard.png)
+![Olist_Page_1](Olist_Page_1.png)
+![Olist_Page_2](Olist_Page_2.png)
+![Olist_Page_3](Olist_Page_3.png)
+![Olist_Page_4](Olist_Page_4.png)
+![Olist_Page_5](Olist_Page_5.png)
+![Olist_Page_6](Olist_Page_6.png)
 
 ## Data
 99.4K orders and 96.1K customers, with R$15.84M in revenue.
